@@ -2,19 +2,19 @@
   "current": "b26",
   "currentStart": "2026-10-25",
   "currentEnd": "2027-03-28",
-  "updated": "2026-12-20T22:30:33.495Z",
+  "updated": "2026-12-27T22:55:34.512Z",
   "seasons": [
     {
       "code": "a26",
       "season": "A26",
       "count": 8585,
-      "generated": "2026-12-20T22:30:30.423Z"
+      "generated": "2026-12-27T22:55:32.852Z"
     },
     {
       "code": "b26",
       "season": "B26",
       "count": 7958,
-      "generated": "2026-12-20T22:30:32.217Z"
+      "generated": "2026-12-27T22:55:33.834Z"
     }
   ]
 }
